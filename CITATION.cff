@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite the software and identify the release or commit you used."
+type: software
+title: "Tight communication bounds for prediction in binary freezing cellular automata"
+authors:
+  - given-names: Tianze
+    family-names: Cai
+    orcid: "https://orcid.org/0009-0001-6966-8100"
+repository-code: "https://github.com/ghost-anpo/binary-freezing-ca"
+license-url: "https://github.com/ghost-anpo/binary-freezing-ca/blob/main/LICENSE"
+abstract: >-
+  Lean 4 formalization of matching lower and upper bounds for the deterministic
+  two-party communication complexity of predicting a single cell in a binary
+  freezing cellular automaton. For each fixed dimension d >= 1, the bounds
+  imply a worst-case cost of Theta(n^(d-1) log(n+1)) bits at time n.
+keywords:
+  - cellular automata
+  - communication complexity
+  - formal verification
+  - Lean 4

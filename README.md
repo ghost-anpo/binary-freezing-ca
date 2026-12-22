@@ -87,6 +87,10 @@ Only the layers $x=0$ and $x=1$ exchange information across the cut. Each player
 
 ## Authorship and verification
 
-Anpo ([@ghost-anpo](https://github.com/ghost-anpo)). OpenAI Codex assisted with the construction, proof development, Lean implementation and documentation. See the [review guide](REVIEW.md) for the correspondence between the formal model and the communication problem. This repository makes no claim of priority or external peer review.
+**Tianze Cai** (Anpo, [@ghost-anpo](https://github.com/ghost-anpo)) · [ORCID 0009-0001-6966-8100](https://orcid.org/0009-0001-6966-8100)
+
+To cite this Lean 4 formalization, use [CITATION.cff](CITATION.cff) and include the commit or release you verified.
+
+OpenAI Codex assisted with the construction, proof development, Lean implementation and documentation. See the [review guide](REVIEW.md) for the correspondence between the formal model and the communication problem. This repository makes no claim of priority or external peer review.
 
 [Copyright © 2026 Anpo. All rights reserved.](LICENSE)
