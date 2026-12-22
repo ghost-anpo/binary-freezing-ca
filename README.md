@@ -1,6 +1,7 @@
 # Tight communication bounds for prediction in binary freezing cellular automata
 
 [![Lean proof audit](https://github.com/ghost-anpo/binary-freezing-ca/actions/workflows/lean.yml/badge.svg)](https://github.com/ghost-anpo/binary-freezing-ca/actions/workflows/lean.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25535782.svg)](https://doi.org/10.5281/zenodo.25535782)
 
 How much information must two players exchange to predict one cell if each cell can change only once?
 
@@ -89,7 +90,7 @@ Only the layers $x=0$ and $x=1$ exchange information across the cut. Each player
 
 **Tianze Cai** (Anpo, [@ghost-anpo](https://github.com/ghost-anpo)) · [ORCID 0009-0001-6966-8100](https://orcid.org/0009-0001-6966-8100)
 
-To cite this Lean 4 formalization, use [CITATION.cff](CITATION.cff) and include the commit or release you verified.
+To cite this Lean 4 formalization, use [CITATION.cff](CITATION.cff) and include the commit or release you verified. The [Zenodo archive](https://doi.org/10.5281/zenodo.25535782) preserves commit [`ec7ca9235bf89`](https://github.com/ghost-anpo/binary-freezing-ca/tree/ec7ca9235bf89186eb830b6a646887d71a271279).
 
 OpenAI Codex assisted with the construction, proof development, Lean implementation and documentation. See the [review guide](REVIEW.md) for the correspondence between the formal model and the communication problem. This repository makes no claim of priority or external peer review.
 

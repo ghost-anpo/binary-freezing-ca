@@ -6,6 +6,10 @@ authors:
   - given-names: Tianze
     family-names: Cai
     orcid: "https://orcid.org/0009-0001-6966-8100"
+doi: "10.5281/zenodo.25535782"
+version: "ec7ca9235bf89"
+commit: "ec7ca9235bf89186eb830b6a646887d71a271279"
+date-released: 2026-12-23
 repository-code: "https://github.com/ghost-anpo/binary-freezing-ca"
 license-url: "https://github.com/ghost-anpo/binary-freezing-ca/blob/main/LICENSE"
 abstract: >-
